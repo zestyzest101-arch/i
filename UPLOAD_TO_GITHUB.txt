@@ -1,0 +1,14 @@
+LIFELINK COMPLETE COMMUNITY WELFARE WEBSITE
+
+1. Extract this ZIP on your computer.
+2. Upload ALL CONTENTS inside the extracted folder to the ROOT of your GitHub repository.
+3. Keep database/, services/ and .streamlit/ as folders. Do not create duplicate nested folders.
+4. In Streamlit Community Cloud, set Main file path to app.py.
+5. Optional: configure ADMIN_EMAIL and ADMIN_PASSWORD in Streamlit app Secrets to create the administrator account.
+   Example:
+   ADMIN_EMAIL = "admin@example.com"
+   ADMIN_PASSWORD = "choose-a-long-unique-password"
+6. Do not upload a local .db file or secrets.toml.
+
+The app is a working school-project prototype. For a real public service, configure persistent database hosting,
+secure admin access, privacy controls, moderation and verified partner organisations before accepting real requests.
